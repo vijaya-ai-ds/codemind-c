@@ -8,5 +8,6 @@ int main()
         remainder=n%10;
         printf("%d",remainder);
     }
+    
     return 0;
 }
